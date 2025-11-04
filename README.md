@@ -14,3 +14,4 @@ A simple weather forecast web app using **OpenWeatherMap API**.
 4. To host online, upload this folder to [Netlify](https://www.netlify.com/).
 
 Enjoy! 🌤
+
